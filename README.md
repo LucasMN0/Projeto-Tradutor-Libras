@@ -1,12 +1,13 @@
 # Tradutor de Libras
 
 ## Objetivo
-O Tradutor de Libras é um projeto do PET Computação que visa ajudar os membros a aprenderem e aplicarem modelos de previsão, bem como ajudar de incentivo ao aprendizado de Libras.
+O Tradutor de Libras é um projeto que visa ajudar os membros a aprenderem e aplicarem modelos de previsão em um Raspberry Pi 4, bem como ajudar de incentivo ao aprendizado de Libras.
 
 ## Metodologia
 O projeto foca na previsão de sinais do alfabeto de Libras que não exigem movimento (ou seja, todas as letras, excluindo H, J, K, X e Z). <br><br>
 O dataset foi coletado pelos próprios membros do PET e voluntários. <br><br>
 Esse projeto foi fortemente inspirado nesse repositório: https://github.com/computervisioneng/sign-language-detector-python
+Repositório do PET: https://github.com/PETComputacaoUFPR/tradutor_libras
 
 ## Instalando bibliotecas necessárias
 ```console
@@ -56,5 +57,3 @@ Dependendo da máquina, os comando acimas podem usar "python" ou "python3".
 <br><br>
 
 Nos arquivos que usam câmera, pode ser necessário mudar o argumento do cv2.VideoCapture. Para a maioria das máquinas, usar 0 como argumento deve funcionar, mas dependendo da situação pode ser necessário usar outros valores (por exemplo, se tiver mais de uma câmera ligada ao sistema). Nesses casos, 1 ou 2 como argumento devem funcionar.
-
-## Dificuldades com Python -> Vale ressaltar a existência do material do curso básico da linguagem dentro do repositório do PET e a gravação da aula com o material nos arquivos do projeto.
